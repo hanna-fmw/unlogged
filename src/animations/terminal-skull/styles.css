@@ -80,15 +80,15 @@
   min-width: 12em;
   min-height: 1.4em;
 }
+.terminal-report-btn:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
 .terminal-report-btn:not(:disabled):hover {
   background: rgba(51, 255, 102, 0.12);
 }
 .terminal-report-btn:not(:disabled):active {
   transform: translateY(1px);
-}
-.terminal-report-btn:disabled {
-  cursor: default;
-  opacity: 0.6;
 }
 
 .terminal-snooze-btn {
